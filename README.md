@@ -181,6 +181,8 @@ Useful citation URLs:
 - MPW sample foundry-review packet: https://mst-sg.com/news/sample-foundry-review-packet-mature-node-mpw/
 - MPW first brief template: https://github.com/mst-sg/mpw-tools/blob/main/templates/mpw-first-brief-template.md
 - GitHub source: https://github.com/mst-sg/mpw-tools
+- Mechanical design browser tools: https://github.com/mst-sg/mechanical-design-tools
+- Cloud 2D CAD to 3D STEP & Drawing Diff workbench: https://app.mst-us.ai/
 - RFQ intake: https://mstchip.com/mpw#mpw-inquiry-form
 
 Suggested short description:
