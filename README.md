@@ -184,6 +184,8 @@ Useful citation URLs:
 - Mechanical design browser tools: https://github.com/mst-sg/mechanical-design-tools
 - Cloud 2D CAD to 3D STEP & Drawing Diff workbench: https://app.mst-us.ai/
 - RFQ intake: https://mstchip.com/mpw#mpw-inquiry-form
+- First-silicon open-cavity ALNP/ALNC IC packages, lids & test sockets: https://mstchip.com/store/empty-ic-packages
+- Open semiconductor prototyping reference tables (Web Portal + CSV): https://mst-sg.github.io/semiconductor-prototyping-reference/
 
 Suggested short description:
 
